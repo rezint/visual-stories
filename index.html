@@ -3,54 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Parth Damor | Emerging Visual Storyteller & Photography Portfolio. Specializing in intimate celebrations, low-light ambient spaces, and candid photography in Ahmedabad, Gujarat.">
-    <meta name="keywords" content="Parth Damor, Photography, Photographer Ahmedabad, Event Photography, Intimate Celebrations, Ambient Lighting, The Binge Town Photographer, Low Light Photography, Visual Storyteller">
+    <meta name="description" content="Parth Damor — Event photography and celebration reels in Ahmedabad. Candid birthdays, proposals, anniversaries, and low-light shoots at The Binge Town.">
+    <meta name="keywords" content="Parth Damor, Event Photographer Ahmedabad, Birthday Photography Ahmedabad, Celebration Reels, iPhone Shoot, The Binge Town">
     <meta name="author" content="Parth Damor">
 
-    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://parthdamor12.github.io/parthdamor/">
-    <meta property="og:title" content="Parth Damor | Emerging Visual Storyteller & Photography Portfolio">
-    <meta property="og:description" content="Cinematic editorial photography portfolio of Parth Damor. Capturing raw emotion, ambient celebration spaces, and low-light visual stories.">
-    <meta property="og:image" content="assets/binge_town_cover.jpg">
+    <meta property="og:title" content="Parth Damor | Event Photography & Celebration Reels in Ahmedabad">
+    <meta property="og:description" content="Real birthday, proposal, and couple celebration shoots captured in Ahmedabad.">
+    <meta property="og:image" content="assets/shoots/shoot-01-proposal.jpg">
 
-    <!-- Twitter Cards -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://parthdamor12.github.io/parthdamor/">
-    <meta property="twitter:title" content="Parth Damor | Emerging Visual Storyteller & Photography Portfolio">
-    <meta property="twitter:description" content="Cinematic editorial photography portfolio of Parth Damor. Capturing raw emotion, ambient celebration spaces, and low-light visual stories.">
-    <meta property="twitter:image" content="assets/binge_town_cover.jpg">
-
-    <!-- SEO Essentials -->
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://parthdamor12.github.io/parthdamor/">
 
-    <title>Parth Damor | Emerging Visual Storyteller & Photography Portfolio</title>
+    <title>Parth Damor | Event Photography &amp; Celebration Reels</title>
 
-    <!-- Google Fonts: Cinzel for editorial headlines, Syne for modern display, Plus Jakarta Sans & Space Grotesk -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
-
-    <!-- FontAwesome for brand icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Structured Data (JSON-LD) for Search Engines -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Parth Damor",
-      "jobTitle": "Emerging Visual Storyteller & Photographer",
+      "jobTitle": "Event Photographer & Reel Creator",
       "url": "https://parthdamor12.github.io/parthdamor/",
       "image": "https://parthdamor12.github.io/parthdamor/assets/profile.jpg",
-      "description": "Emerging photographer and visual storyteller based in Gujarat, India with 6 months of practical experience capturing private celebrations, ambient interiors, and candid moments.",
+      "description": "Event photographer and celebration reel creator in Ahmedabad, India with practical experience at The Binge Town.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Ahmedabad",
@@ -59,227 +42,190 @@
       },
       "sameAs": [
         "https://www.instagram.com/i_am_parth_damor",
-        "https://github.com/parthdamor12",
-        "https://x.com/parthdamor"
-      ],
-      "knowsAbout": ["Event Photography", "Low-Light Ambient Photography", "Spatial Photography", "Cinematography", "Lighting Balance", "Visual Storytelling"]
+        "https://github.com/parthdamor12"
+      ]
     }
     </script>
 </head>
 <body>
 
-    <!-- Scroll Progress Indicator (Psychological Continuity) -->
-    <div class="scroll-progress-bar" id="scroll-progress" aria-hidden="true"></div>
+    <!-- Top Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="wordmark">Parth Damor</a>
 
-    <!-- Subtle Film Grain Overlay -->
-    <div class="film-grain-overlay" aria-hidden="true"></div>
-
-    <!-- Custom Interactive Cursor (Desktop) -->
-    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
-
-    <!-- Navigation Bar -->
-    <header class="site-nav" id="main-header">
-        <div class="container nav-inner">
-            <a href="#hero" class="brand-mark" id="brand-link">
-                <span class="brand-name">Parth Damor</span>
-                <span class="brand-tag">Visual Storyteller // 06M in Frame</span>
-            </a>
-
-            <nav class="nav-links-desktop" id="nav-desktop">
-                <li><a href="#gallery" class="nav-link" id="link-gallery">Visuals</a></li>
-                <li><a href="#about" class="nav-link" id="link-about">About</a></li>
-                <li><a href="#experience" class="nav-link" id="link-experience">Binge Town</a></li>
-                <li><a href="#reviews" class="nav-link" id="link-reviews">Reviews</a></li>
-                <li><a href="#learning" class="nav-link" id="link-learning">Learning Frame</a></li>
-                <li><a href="#mentor" class="nav-link" id="link-mentor">AI Mentor</a></li>
-                <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+            <nav aria-label="Primary navigation">
+                <ul class="nav-desktop">
+                    <li><a href="#work" class="nav-link">Work</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
             </nav>
 
-            <div class="nav-action-wrap" style="display: flex; align-items: center; gap: 16px;">
-                <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20saw%20your%20photography%20portfolio%20and%20would%20love%20to%20discuss%20a%20shoot%20or%20collaboration!" target="_blank" class="nav-status-badge" style="text-decoration: none;">
-                    <span class="status-dot-pulse"></span>
-                    <span>Available for Shoots</span>
+            <div class="header-actions">
+                <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20saw%20your%20photography%20work%20and%20want%20to%20book%20a%20shoot." target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                    <i data-lucide="message-circle" class="icon"></i>
+                    <span>Book a shoot</span>
                 </a>
-
-                <button class="mobile-menu-trigger" id="mobile-menu-trigger" aria-label="Toggle navigation drawer">
-                    <i data-lucide="menu" id="menu-icon"></i>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+                    <i data-lucide="menu" class="icon"></i>
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- Mobile Drawer Navigation -->
-    <div class="mobile-drawer-overlay" id="mobile-overlay"></div>
-    <aside class="mobile-drawer" id="mobile-drawer">
-        <div class="mobile-drawer-top">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
-                <span class="brand-name">PARTH.</span>
-                <button id="mobile-close-btn" style="background:none; border:none; color:#fff; cursor:pointer;" aria-label="Close menu">
-                    <i data-lucide="x"></i>
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <div>
+            <div class="mobile-drawer-head">
+                <span class="wordmark">Parth Damor</span>
+                <button class="mobile-menu-btn" id="mobile-close-btn" aria-label="Close menu" style="display: inline-flex;">
+                    <i data-lucide="x" class="icon"></i>
                 </button>
             </div>
-            <ul class="mobile-nav-links">
-                <li><a href="#hero" class="mobile-link">Home</a></li>
-                <li><a href="#gallery" class="mobile-link">Selected Visuals</a></li>
-                <li><a href="#about" class="mobile-link">About & Story</a></li>
-                <li><a href="#experience" class="mobile-link">The Binge Town Experience</a></li>
-                <li><a href="#reviews" class="mobile-link">Verified Reviews</a></li>
-                <li><a href="#learning" class="mobile-link">The Learning Frame</a></li>
-                <li><a href="#mentor" class="mobile-link">AI Photography Mentor</a></li>
-                <li><a href="#contact" class="mobile-link">Get In Touch</a></li>
+            <ul class="mobile-drawer-links">
+                <li><a href="#work" class="mobile-link">Selected work</a></li>
+                <li><a href="#reviews" class="mobile-link">Client reviews</a></li>
+                <li><a href="#about" class="mobile-link">About &amp; experience</a></li>
+                <li><a href="#contact" class="mobile-link">Book a shoot</a></li>
             </ul>
         </div>
-        <div class="mobile-drawer-bottom">
-            <p class="font-mono text-muted" style="font-size: 0.75rem;">Ahmedabad, Gujarat // +91 94285 28001</p>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+            <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20want%20to%20book%20a%20shoot." target="_blank" rel="noopener" class="btn btn-md btn-primary" style="width: 100%;">
+                <i data-lucide="message-circle" class="icon"></i>
+                <span>WhatsApp +91 94285 28001</span>
+            </a>
+            <span style="font-size: 13px; color: var(--text-muted); text-align: center;">Ahmedabad, Gujarat</span>
         </div>
-    </aside>
+    </div>
 
-    <main>
-        <!-- Hero Section // Cinematic Prologue -->
-        <section class="hero-cinema" id="hero">
-            <div class="hero-background-media">
-                <img src="assets/binge_town_cover.jpg" alt="Cinematic Photography Background by Parth Damor" class="hero-bg-img">
-                <div class="hero-vignette"></div>
-                <div class="hero-gradient-bottom"></div>
-            </div>
-
-            <div class="container" style="position: relative; z-index: 5;">
-                <div class="hero-meta-bar">
-                    <span class="hero-coords"><i data-lucide="map-pin" style="width: 14px; display: inline;"></i> 23.0225° N, 72.5714° E // AHMEDABAD, IN</span>
-                    <span>ROLL // 01 &mdash; 06 MONTHS PRACTICAL IN FRAME</span>
-                    <span style="color: var(--accent-gold);"><i data-lucide="aperture" style="width: 14px; display: inline;"></i> SHUTTER // OPEN</span>
-                </div>
-
-                <div class="hero-stage-content">
-                    <div class="hero-badge-editorial">
-                        <i data-lucide="camera" style="width: 14px;"></i>
-                        <span>Emerging Visual Storyteller &amp; Photographer</span>
-                    </div>
-
-                    <h1 class="hero-grand-title">
-                        Parth <span>Damor</span>
-                    </h1>
-
-                    <p class="hero-manifesto">
-                        6 months of hands-on shooting, chasing authentic light, intimate celebration moments, and low-light mood. No fabricated accolades—just an honest visual eye, genuine curiosity, and relentless dedication to learning the craft.
-                    </p>
-
-                    <div class="hero-cta-group">
-                        <a href="#gallery" class="btn-cinema btn-cinema-primary" id="btn-explore-work">
-                            <span>Explore Photography</span>
-                            <i data-lucide="arrow-down-right"></i>
-                        </a>
-                        <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20would%20like%20to%20discuss%20a%20photography%20assignment%20or%20event%20shoot." target="_blank" class="btn-cinema btn-cinema-secondary" id="btn-hero-inquire">
-                            <span>Book an Assignment</span>
-                            <i data-lucide="message-square"></i>
-                        </a>
-                    </div>
-
-                    <!-- Hero Quick Strip (Real photography room anchors) -->
-                    <div class="hero-reel-strip">
-                        <a href="project.html?id=binge-town-celebrations" class="reel-strip-item">
-                            <img src="assets/binge_town_1.png" alt="Binge Town Celebrations" class="reel-thumb-img">
-                            <div>
-                                <span class="reel-info-tag">Celebrations</span>
-                                <h4 class="reel-info-title">The Binge Town</h4>
-                            </div>
-                        </a>
-                        <a href="project.html?id=binge-town-noir" class="reel-strip-item">
-                            <img src="assets/noir_room.png" alt="Noir Room Neon" class="reel-thumb-img">
-                            <div>
-                                <span class="reel-info-tag">Theme 1</span>
-                                <h4 class="reel-info-title">Noir Room</h4>
-                            </div>
-                        </a>
-                        <a href="project.html?id=binge-town-aurum" class="reel-strip-item">
-                            <img src="assets/aurum_room.png" alt="Aurum Suite" class="reel-thumb-img">
-                            <div>
-                                <span class="reel-info-tag">Theme 2</span>
-                                <h4 class="reel-info-title">Aurum Room</h4>
-                            </div>
-                        </a>
-                        <a href="project.html?id=binge-town-ruby" class="reel-strip-item">
-                            <img src="assets/ruby_room.png" alt="Ruby Suite" class="reel-thumb-img">
-                            <div>
-                                <span class="reel-info-tag">Theme 3</span>
-                                <h4 class="reel-info-title">Ruby Room</h4>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Selected Photography // Asymmetric Editorial Gallery -->
-        <section class="section-gallery" id="gallery">
+    <main id="top">
+        <!-- Hero + Immediate Top 6 Real Shoots -->
+        <section class="hero-section">
             <div class="container">
-                <div class="section-header-editorial">
-                    <span class="section-eyebrow">Curated Visuals // 100% Genuine Work</span>
-                    <h2 class="section-headline">The Binge Town Celebration &amp; Room Studies</h2>
-                    <p class="section-subheadline">
-                        Every professional venue frame below was captured during my work at <strong>The Binge Town</strong> (Ahmedabad) across its 5 signature themed rooms (Noir, Aurum, Ruby, Topaz, Garnet), alongside independent personal lighting studies.
-                    </p>
-                </div>
-
-                <!-- Gallery Category Filters -->
-                <div class="gallery-filter-bar" id="gallery-filters">
-                    <button class="gallery-filter-btn active" data-filter="all">All Works (08)</button>
-                    <button class="gallery-filter-btn" data-filter="events">Live Celebrations</button>
-                    <button class="gallery-filter-btn" data-filter="rooms">Binge Town Rooms (5 Themes)</button>
-                    <button class="gallery-filter-btn" data-filter="decor">Decor &amp; Setups</button>
-                    <button class="gallery-filter-btn" data-filter="studies">Independent Studies</button>
-                </div>
-
-                <!-- Editorial Asymmetric Grid (Injected dynamically & rendered gracefully) -->
-                <div class="editorial-gallery-grid" id="editorial-gallery-grid">
-                    <!-- Populated by script.js from photographyData -->
-                </div>
-            </div>
-        </section>
-
-        <!-- About Me // Honest Narrative -->
-        <section class="section-about" id="about">
-            <div class="container">
-                <div class="about-editorial-grid">
-                    <div class="about-portrait-frame">
-                        <div class="about-portrait-border">
-                            <img src="assets/profile.jpg" alt="Parth Damor - Photographer" class="about-portrait-img">
+                <div class="hero-top-grid">
+                    <div>
+                        <div class="hero-location">
+                            <i data-lucide="map-pin" class="icon"></i>
+                            <span>Ahmedabad · Event photography &amp; reels</span>
                         </div>
-                        <div class="about-portrait-badge">
-                            <span class="portrait-badge-time">~06M</span>
-                            <span class="portrait-badge-label">Active Practical Craft</span>
-                        </div>
-                    </div>
-
-                    <div class="about-story-content">
-                        <span class="section-eyebrow">The Story Behind the Lens</span>
-                        <h2 class="about-lead-statement">
-                            "100% Genuine Exposure: I worked specifically with The Binge Town in Ahmedabad. No fake agencies or invented client lists."
-                        </h2>
-                        <p class="about-story-text">
-                            I am an emerging photographer based in Gujarat, India with approximately six months of practical camera work. I believe in complete transparency about my creative journey: my professional experience has been forged exclusively with <strong>The Binge Town</strong> (Ahmedabad), a private celebration theatre.
+                        <h1 class="hero-title">Real celebration moments, captured as they happen</h1>
+                        <p class="hero-subhead">
+                            Candid birthdays, proposals, and low-light shoots on iPhone and camera at The Binge Town.
                         </p>
-                        <p class="about-story-text">
-                            The themed rooms featured across this portfolio—<strong>Noir, Aurum, Ruby, Topaz, and Garnet</strong>—are the actual custom-designed mini-theatres where I managed shifts, directed celebration photography, and captured raw milestone memories (cake cuttings, surprise entries, and date nights) under challenging low-light conditions.
+                    </div>
+
+                    <div class="hero-right-col">
+                        <div class="hero-cta-row">
+                            <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20book%20a%20shoot." target="_blank" rel="noopener" class="btn btn-md btn-primary">
+                                <i data-lucide="message-circle" class="icon"></i>
+                                <span>Book on WhatsApp</span>
+                            </a>
+                            <a href="https://www.instagram.com/i_am_parth_damor" target="_blank" rel="noopener" class="btn btn-md btn-secondary">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                        <div class="trust-line">
+                            <span class="trust-rating">
+                                <i data-lucide="star" class="icon"></i>
+                                <span>5.0 on Google</span>
+                            </span>
+                            <span>·</span>
+                            <span>12 real shoots</span>
+                            <span>·</span>
+                            <span>6 playable reels</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top 6 Featured Real Shoots Visible Immediately -->
+                <div class="top-work-strip" id="top-work-strip" aria-label="Featured real shoots">
+                    <!-- Injected by script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Full Selected Work Gallery -->
+        <section class="section" id="work">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title">Selected shoots</h2>
+                        <p class="section-subtitle">Click any shoot to watch the 15-second reel or view the full photograph</p>
+                    </div>
+
+                    <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Filter shoots by category">
+                        <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All (12)</button>
+                        <button class="filter-tab" data-filter="birthdays" role="tab" aria-selected="false">Birthdays</button>
+                        <button class="filter-tab" data-filter="couples" role="tab" aria-selected="false">Couples &amp; proposals</button>
+                        <button class="filter-tab" data-filter="family" role="tab" aria-selected="false">Family</button>
+                        <button class="filter-tab" data-filter="reels" role="tab" aria-selected="false">Video reels</button>
+                    </div>
+                </div>
+
+                <div class="work-grid" id="work-grid">
+                    <!-- Injected by script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Trust & Verified Google Reviews -->
+        <section class="section" id="reviews">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title">Client reviews</h2>
+                        <p class="section-subtitle">Real Google reviews from celebration shoots at The Binge Town, Ahmedabad</p>
+                    </div>
+                </div>
+
+                <div class="reviews-layout">
+                    <div class="reviews-cards-col" id="reviews-col">
+                        <!-- Injected by script.js -->
+                    </div>
+
+                    <div class="shift-proof-card">
+                        <img src="assets/parth-bingetown-shift.jpg" alt="Parth Damor on shift with guests at The Binge Town Ahmedabad" class="shift-proof-img" loading="lazy">
+                        <div class="shift-proof-caption">
+                            <div class="shift-proof-title">On shift at The Binge Town</div>
+                            <div class="shift-proof-sub">Parth with guests after a celebration shoot in Ahmedabad</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Experience -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-portrait">
+                        <img src="assets/profile.jpg" alt="Parth Damor portrait" loading="lazy">
+                    </div>
+
+                    <div class="about-copy">
+                        <h2 class="section-title">Six months behind the lens at The Binge Town</h2>
+                        <p>
+                            I am an emerging photographer and reel creator based in Ahmedabad, Gujarat. Over the last six months working as Assistant Shift In-Charge and Visual Creator at The Binge Town, I learned how to shoot real celebrations inside dark screening rooms with neon signage, sparklers, and moving guests.
+                        </p>
+                        <p>
+                            Instead of staged poses, I focus on the genuine moments people actually want to keep—cake cuttings, surprise entries, proposals, and family milestones—delivered cleanly for Instagram and WhatsApp.
                         </p>
 
-                        <!-- Guiding Pillars -->
-                        <div class="about-pillars-grid">
-                            <div class="pillar-card">
-                                <span class="pillar-num">PILLAR // 01</span>
-                                <h4 class="pillar-title">Light Before Subject</h4>
-                                <p class="pillar-desc">Reading shadows, ambient falloff, and color temperatures before pressing the shutter.</p>
+                        <div class="facts-list">
+                            <div class="fact-row">
+                                <span class="fact-label">Experience</span>
+                                <span class="fact-value tabular">~6 months hands-on shooting</span>
                             </div>
-                            <div class="pillar-card">
-                                <span class="pillar-num">PILLAR // 02</span>
-                                <h4 class="pillar-title">Candid Sincerity</h4>
-                                <p class="pillar-desc">Capturing split-second smiles and quiet glances rather than forced, rigid poses.</p>
+                            <div class="fact-row">
+                                <span class="fact-label">Venue</span>
+                                <span class="fact-value">The Binge Town, Ahmedabad</span>
                             </div>
-                            <div class="pillar-card">
-                                <span class="pillar-num">PILLAR // 03</span>
-                                <h4 class="pillar-title">Relentless Growth</h4>
-                                <p class="pillar-desc">Documenting every shoot as an experiment to continuously refine composition and technique.</p>
+                            <div class="fact-row">
+                                <span class="fact-label">Gear &amp; focus</span>
+                                <span class="fact-value">iPhone Pro &amp; DSLR · Candid shoots &amp; 9:16 reels</span>
                             </div>
                         </div>
                     </div>
@@ -287,282 +233,82 @@
             </div>
         </section>
 
-        <!-- Experience // The Binge Town Chapter -->
-        <section class="section-experience" id="experience">
+        <!-- Contact & Direct Booking -->
+        <section class="section" id="contact" style="border-bottom: none;">
             <div class="container">
-                <div class="section-header-editorial">
-                    <span class="section-eyebrow">Professional Exposure</span>
-                    <h2 class="section-headline">The Binge Town Experience</h2>
-                    <p class="section-subheadline">
-                        Verified hands-on work managing shift operations and directing celebration photography &amp; videography inside private mini-theatres.
-                    </p>
-                </div>
-
-                <div class="experience-card-featured">
-                    <div class="experience-header-strip">
-                        <div>
-                            <h3 class="exp-role-title">Assistant Shift In-Charge &amp; Visual Creator</h3>
-                            <span class="exp-company-tag">The Binge Town &mdash; Ahmedabad, Gujarat</span>
-                            <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;">
-                                <span class="nav-status-badge" style="border-color: rgba(255,255,255,0.2); color: #fff;">Noir (Theme 1)</span>
-                                <span class="nav-status-badge" style="border-color: rgba(255,255,255,0.2); color: #fff;">Aurum (Theme 2)</span>
-                                <span class="nav-status-badge" style="border-color: rgba(255,255,255,0.2); color: #fff;">Ruby (Theme 3)</span>
-                                <span class="nav-status-badge" style="border-color: rgba(255,255,255,0.2); color: #fff;">Topaz (Theme 4)</span>
-                                <span class="nav-status-badge" style="border-color: rgba(255,255,255,0.2); color: #fff;">Garnet (Theme 5)</span>
-                            </div>
-                        </div>
-                        <span class="exp-tenure-badge">Exclusive Practical Work</span>
-                    </div>
-
-                    <div class="experience-body-grid">
-                        <div>
-                            <p style="color: var(--text-warm); font-size: 1.05rem; line-height: 1.7; margin-bottom: 20px;">
-                                The Binge Town operates 5 custom-themed mini-theatres under one roof. Each room has distinct acoustics and ambient lighting—from electric neon in Noir to warm gold in Aurum. My dual responsibility was running shift operations smoothly while executing professional photo &amp; video captures for celebrating guests.
-                            </p>
-                            <ul class="exp-responsibilities-list">
-                                <li>
-                                    <i data-lucide="check"></i>
-                                    <span><strong>Shooting in All 5 Themed Rooms:</strong> Captured customer celebrations across Noir, Aurum, Ruby, Topaz, and Garnet, adapting camera settings to the distinct lighting color of each room.</span>
-                                </li>
-                                <li>
-                                    <i data-lucide="check"></i>
-                                    <span><strong>Low-Light Balance &amp; Fog Entries:</strong> Directed guest entrances during theatrical fog releases, calibrating exposure to keep faces clear while preserving dramatic mood lighting.</span>
-                                </li>
-                                <li>
-                                    <i data-lucide="check"></i>
-                                    <span><strong>Customer Satisfaction &amp; Shift Execution:</strong> Managed shift flow to ensure celebrations ran on time, resulting in direct 5-star Google reviews praising photography and attentiveness.</span>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div>
-                            <span class="font-mono text-muted" style="font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 12px;">Visual Venue Proof (The 5 Rooms)</span>
-                            <div class="exp-visual-proof">
-                                <img src="assets/noir_room.png" alt="Noir Room (The Binge Town)" class="exp-proof-img" title="Noir Room">
-                                <img src="assets/aurum_room.png" alt="Aurum Room (The Binge Town)" class="exp-proof-img" title="Aurum Room">
-                                <img src="assets/ruby_room.png" alt="Ruby Room (The Binge Town)" class="exp-proof-img" title="Ruby Room">
-                                <img src="assets/topaz_room.png" alt="Topaz Room (The Binge Town)" class="exp-proof-img" title="Topaz Room">
-                            </div>
-                        </div>
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title">Book a shoot</h2>
+                        <p class="section-subtitle">Available for birthdays, private celebrations, portraits, and event reels in Ahmedabad</p>
                     </div>
                 </div>
-            </div>
-        </section>
 
-        <!-- Client Reviews // Verified Testimonials -->
-        <section class="section-reviews" id="reviews">
-            <div class="container">
-                <div class="section-header-editorial">
-                    <span class="section-eyebrow">Client Feedback</span>
-                    <h2 class="section-headline">Verified Reviews &amp; Client Words</h2>
-                    <p class="section-subheadline">
-                        Real testimonials from clients who experienced my event shoots and visual services at The Binge Town. Preserved exactly in their original wording.
-                    </p>
-                </div>
-
-                <div class="reviews-grid" id="reviews-container">
-                    <!-- Injected dynamically from clientReviews in projects-data.js -->
-                </div>
-            </div>
-        </section>
-
-        <!-- The Learning Frame // Growth, Experiments & Evolution -->
-        <section class="section-learning" id="learning">
-            <div class="container">
-                <div class="section-header-editorial">
-                    <span class="section-eyebrow">Continuous Evolution</span>
-                    <h2 class="section-headline">The Learning Frame</h2>
-                    <p class="section-subheadline">
-                        I believe in transparency. Documenting real-world lighting experiments, composition challenges, and technical hurdles as I continuously elevate my craft.
-                    </p>
-                </div>
-
-                <div class="learning-experiments-stack" id="learning-stack">
-                    <!-- Populated by script.js from learningExperiments -->
-                </div>
-            </div>
-        </section>
-
-        <!-- AI Photography Mentor // Aperture AI -->
-        <section class="section-ai-mentor" id="mentor">
-            <div class="container">
-                <div class="section-header-editorial">
-                    <span class="section-eyebrow">Creative Intelligence</span>
-                    <h2 class="section-headline">Aperture AI &mdash; Photography Mentor</h2>
-                    <p class="section-subheadline">
-                        An interactive photography mentor tool designed to provide on-the-spot camera setting calculations, lighting recipes, and creative shoot challenges.
-                    </p>
-                </div>
-
-                <div class="mentor-console">
-                    <div class="mentor-header-bar">
-                        <div class="mentor-brand">
-                            <span class="mentor-ai-badge">AI MENTOR</span>
-                            <span class="mentor-title-text">Aperture Creative Engine</span>
-                        </div>
-                        <span class="font-mono" style="font-size: 0.72rem; color: var(--accent-gold);">
-                            <i data-lucide="cpu" style="width: 14px; display: inline;"></i> READY // CLIENT SIMULATOR
-                        </span>
-                    </div>
-
-                    <div class="mentor-body-grid">
-                        <!-- Left: Scenario Selector -->
-                        <div>
-                            <span class="font-mono text-muted" style="font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 14px;">Select Shoot Scenario</span>
-                            <div class="scenario-selector-list" id="scenario-selector-list">
-                                <!-- Populated dynamically from aiMentorPresets -->
-                            </div>
-                        </div>
-
-                        <!-- Right: Dynamic Advice & Challenge Display -->
-                        <div class="mentor-output-card" id="mentor-output-card">
-                            <div class="output-param-row">
-                                <div class="param-box">
-                                    <span class="param-label">Aperture</span>
-                                    <span class="param-value" id="mentor-aperture">f/1.4 - f/2.0</span>
-                                </div>
-                                <div class="param-box">
-                                    <span class="param-label">Shutter Speed</span>
-                                    <span class="param-value" id="mentor-shutter">1/160s - 1/250s</span>
-                                </div>
-                                <div class="param-box">
-                                    <span class="param-label">ISO Target</span>
-                                    <span class="param-value" id="mentor-iso">ISO 1600 - 3200</span>
-                                </div>
-                            </div>
-
-                            <div class="output-advice-box">
-                                <h5 class="advice-title"><i data-lucide="compass" style="width: 14px; display: inline;"></i> Composition &amp; Lighting Recipe</h5>
-                                <p class="advice-text" id="mentor-advice">
-                                    Use room neons as background rim lights (hair light) to separate the subject from dark theater walls. Expose for highlight skin tones.
-                                </p>
-                            </div>
-
-                            <div class="challenge-box">
-                                <h5 class="challenge-title"><i data-lucide="award" style="width: 14px; display: inline;"></i> Creative Growth Challenge</h5>
-                                <p class="challenge-prompt" id="mentor-challenge">
-                                    "Capture the exact moment sparklers reflect in the guest's eyes without washing out their face or crushing the dark background."
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- API Integration Hook Notice -->
-                    <div class="mentor-api-strip">
-                        <div class="api-status-tag">
-                            <i data-lucide="info" style="width: 14px; color: var(--accent-gold);"></i>
-                            <span>Modular Architecture: Currently running curated client-side mentor engine.</span>
-                        </div>
-                        <button class="btn-cinema btn-cinema-secondary" id="btn-api-config" style="padding: 8px 18px; font-size: 0.75rem;">
-                            <i data-lucide="key" style="width: 12px;"></i>
-                            <span>Configure Live AI API</span>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section // Collaboration & Bookings -->
-        <section class="section-contact" id="contact">
-            <div class="container">
-                <div class="section-header-editorial">
-                    <span class="section-eyebrow">Collaboration &amp; Bookings</span>
-                    <h2 class="section-headline">Let's Create Visuals Together</h2>
-                    <p class="section-subheadline">
-                        Open for private celebration shoots, event photography, brand portraits, and creative collaborations in Ahmedabad and across Gujarat.
-                    </p>
-                </div>
-
-                <div class="contact-layout-grid">
-                    <!-- Direct Channels -->
-                    <div class="contact-channels-column">
-                        <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20would%20love%20to%20discuss%20a%20photography%20shoot%20with%20you!" target="_blank" class="channel-item-card" id="contact-whatsapp">
-                            <div class="channel-icon-wrap">
-                                <i data-lucide="phone"></i>
+                <div class="contact-grid">
+                    <div class="contact-links-list">
+                        <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20would%20like%20to%20book%20a%20shoot." target="_blank" rel="noopener" class="contact-row-card">
+                            <div class="contact-icon-box">
+                                <i data-lucide="phone" class="icon"></i>
                             </div>
                             <div>
-                                <span class="channel-type">Direct WhatsApp &amp; Call</span>
-                                <h4 class="channel-val">+91 94285 28001</h4>
+                                <div class="contact-row-label">WhatsApp &amp; phone</div>
+                                <div class="contact-row-val tabular">+91 94285 28001</div>
                             </div>
                         </a>
 
-                        <a href="mailto:damorparth855@gmail.com" class="channel-item-card" id="contact-email">
-                            <div class="channel-icon-wrap">
-                                <i data-lucide="mail"></i>
+                        <a href="mailto:damorparth855@gmail.com" class="contact-row-card">
+                            <div class="contact-icon-box">
+                                <i data-lucide="mail" class="icon"></i>
                             </div>
                             <div>
-                                <span class="channel-type">Email Inquiries</span>
-                                <h4 class="channel-val">damorparth855@gmail.com</h4>
+                                <div class="contact-row-label">Email</div>
+                                <div class="contact-row-val">damorparth855@gmail.com</div>
                             </div>
                         </a>
 
-                        <div class="channel-item-card">
-                            <div class="channel-icon-wrap">
-                                <i data-lucide="map-pin"></i>
+                        <a href="https://www.instagram.com/i_am_parth_damor" target="_blank" rel="noopener" class="contact-row-card">
+                            <div class="contact-icon-box">
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
                             </div>
                             <div>
-                                <span class="channel-type">Base Location</span>
-                                <h4 class="channel-val">Ahmedabad / Gujarat, India</h4>
+                                <div class="contact-row-label">Instagram</div>
+                                <div class="contact-row-val">@i_am_parth_damor</div>
                             </div>
-                        </div>
+                        </a>
 
-                        <div style="margin-top: 10px;">
-                            <span class="font-mono text-muted" style="font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 12px;">Social Channels</span>
-                            <div style="display: flex; gap: 12px;">
-                                <a href="https://www.instagram.com/i_am_parth_damor" target="_blank" class="btn-icon-circle" aria-label="Instagram">
-                                    <i class="fa-brands fa-instagram"></i>
-                                </a>
-                                <a href="https://github.com/parthdamor12" target="_blank" class="btn-icon-circle" aria-label="GitHub">
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                                <a href="https://x.com/parthdamor" target="_blank" class="btn-icon-circle" aria-label="X / Twitter">
-                                    <i class="fa-brands fa-x-twitter"></i>
-                                </a>
+                        <div class="contact-row-card">
+                            <div class="contact-icon-box">
+                                <i data-lucide="map-pin" class="icon"></i>
+                            </div>
+                            <div>
+                                <div class="contact-row-label">Location</div>
+                                <div class="contact-row-val">Ahmedabad, Gujarat</div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Direct Message Form -->
-                    <div class="contact-form-card">
-                        <div style="margin-bottom: 14px;">
-                            <span class="font-mono text-gold" style="font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;">Quick Booking Intent</span>
-                            <div class="booking-intent-chips" id="intent-chips" style="margin-top: 8px;">
-                                <span class="intent-chip active" data-intent="Birthday Celebration Shoot">🎂 Birthday Shoot</span>
-                                <span class="intent-chip" data-intent="Anniversary / Date Night Shoot">💍 Anniversary / Date Night</span>
-                                <span class="intent-chip" data-intent="Private Theater Room Shoot">🎬 Themed Room Shoot</span>
-                                <span class="intent-chip" data-intent="Creative Portrait Session">📸 Portrait Session</span>
-                            </div>
+                    <div class="booking-card">
+                        <div style="font-size: 13px; color: var(--text-secondary); margin-bottom: 10px;">Select occasion</div>
+                        <div class="intent-row" id="intent-row">
+                            <button type="button" class="intent-btn active" data-message="Hi Parth, I want to book a birthday celebration shoot in Ahmedabad.">Birthday</button>
+                            <button type="button" class="intent-btn" data-message="Hi Parth, I want to book a proposal or couple shoot in Ahmedabad.">Proposal / couple</button>
+                            <button type="button" class="intent-btn" data-message="Hi Parth, I want to book an anniversary shoot in Ahmedabad.">Anniversary</button>
+                            <button type="button" class="intent-btn" data-message="Hi Parth, I want to book a family event shoot in Ahmedabad.">Family event</button>
                         </div>
 
-                        <form id="photography-contact-form">
-                            <div class="form-group-editorial">
-                                <label for="contact-name">Your Name</label>
-                                <input type="text" id="contact-name" class="form-input-editorial" placeholder="e.g. Rahul Sharma" required>
+                        <form id="booking-form">
+                            <div class="field-group">
+                                <label for="guest-name">Your name</label>
+                                <input type="text" id="guest-name" class="field-control" placeholder="Rahul Sharma" required>
                             </div>
 
-                            <div class="form-group-editorial">
-                                <label for="contact-email-input">Email Address</label>
-                                <input type="email" id="contact-email-input" class="form-input-editorial" placeholder="e.g. rahul@example.com" required>
+                            <div class="field-group">
+                                <label for="guest-message">Date, venue, or details</label>
+                                <textarea id="guest-message" class="field-control" rows="3" required>Hi Parth, I want to book a birthday celebration shoot in Ahmedabad.</textarea>
                             </div>
 
-                            <div class="form-group-editorial">
-                                <label for="contact-type">Photography Service</label>
-                                <select id="contact-type" class="form-input-editorial" style="background: #13161c;">
-                                    <option value="Celebration / Event Shoot">Private Celebration / Event Shoot</option>
-                                    <option value="Low-Light / Ambient Venue Shoot">Low-Light / Ambient Venue Shoot</option>
-                                    <option value="Portrait Photography">Portrait Photography</option>
-                                    <option value="Creative Collaboration">Creative Collaboration / Other</option>
-                                </select>
-                            </div>
-
-                            <div class="form-group-editorial">
-                                <label for="contact-message">Tell Me About Your Shoot / Vision</label>
-                                <textarea id="contact-message" class="form-textarea-editorial" rows="4" placeholder="Date of event, venue location, or specific visual mood you want to capture..." required></textarea>
-                            </div>
-
-                            <button type="submit" class="btn-cinema btn-cinema-primary" id="btn-submit-inquiry" style="width: 100%;">
-                                <span>Send Direct Inquiry</span>
-                                <i data-lucide="send"></i>
+                            <button type="submit" class="btn btn-md btn-primary" style="width: 100%;">
+                                <i data-lucide="send" class="icon"></i>
+                                <span>Send on WhatsApp</span>
                             </button>
                         </form>
                     </div>
@@ -571,122 +317,67 @@
         </section>
     </main>
 
-    <!-- Footer -->
+    <!-- Quiet Footer -->
     <footer class="site-footer">
-        <div class="container">
-            <div class="footer-top-grid">
-                <div>
-                    <h3 class="footer-brand-title">Parth Damor</h3>
-                    <p class="footer-brand-desc">
-                        Emerging visual storyteller and photographer based in Gujarat, India. Dedicated to honest visual observation, ambient low-light spaces, and continuous growth.
-                    </p>
-                    <div class="footer-social-row">
-                        <a href="https://www.instagram.com/i_am_parth_damor" target="_blank" class="btn-icon-circle" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="https://github.com/parthdamor12" target="_blank" class="btn-icon-circle" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://x.com/parthdamor" target="_blank" class="btn-icon-circle" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
-                        <a href="https://wa.me/919428528001" target="_blank" class="btn-icon-circle" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-                    </div>
-                </div>
-
-                <div>
-                    <span class="font-mono text-muted" style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 16px;">Quick Navigation</span>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; font-family: var(--font-mono); font-size: 0.82rem;">
-                        <li><a href="#gallery" style="color: var(--text-secondary); text-decoration: none;">Selected Visuals</a></li>
-                        <li><a href="#about" style="color: var(--text-secondary); text-decoration: none;">About &amp; Story</a></li>
-                        <li><a href="#experience" style="color: var(--text-secondary); text-decoration: none;">The Binge Town Experience</a></li>
-                        <li><a href="#reviews" style="color: var(--text-secondary); text-decoration: none;">Verified Client Reviews</a></li>
-                        <li><a href="#learning" style="color: var(--text-secondary); text-decoration: none;">The Learning Frame</a></li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="footer-bottom-bar">
-                <p>&copy; 2026 Parth Damor. All Photography &amp; Visual Works Reserved. Crafted with authentic care.</p>
-                <p>Location: Ahmedabad, Gujarat, India</p>
+        <div class="container footer-inner">
+            <span>Parth Damor · Event photography &amp; reels · Ahmedabad</span>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/i_am_parth_damor" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://wa.me/919428528001" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="mailto:damorparth855@gmail.com">Email</a>
             </div>
         </div>
     </footer>
 
-    <!-- Fullscreen Lightbox Modal -->
-    <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Fullscreen photography viewer">
-        <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
-        <div class="lightbox-content-box">
-            <button class="lightbox-close-btn" id="lightbox-close" aria-label="Close viewer">
-                <i data-lucide="x"></i>
+    <!-- Lightbox & Reel Modal -->
+    <div class="viewer-modal" id="viewer-modal" role="dialog" aria-modal="true" aria-labelledby="viewer-title" aria-hidden="true">
+        <div class="viewer-backdrop" id="viewer-backdrop"></div>
+        <div class="viewer-dialog">
+            <button class="viewer-close" id="viewer-close" aria-label="Close preview">
+                <i data-lucide="x" class="icon"></i>
             </button>
-            <div class="lightbox-image-stage">
-                <img id="lightbox-img" src="" alt="Full Resolution Photography" class="lightbox-full-img">
+
+            <div class="viewer-media-box" id="viewer-media-box">
+                <!-- Video or Photo rendered dynamically -->
             </div>
-            <div class="lightbox-details-panel">
+
+            <div class="viewer-info">
                 <div>
-                    <span class="font-mono text-gold" id="lightbox-category" style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase;">CATEGORY</span>
-                    <h3 class="font-editorial" id="lightbox-title" style="font-size: 1.6rem; margin: 8px 0 14px; color: #fff;">Title</h3>
-                    <p class="font-sans" id="lightbox-desc" style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; margin-bottom: 24px;">Description</p>
-                    
-                    <div style="border-top: 1px solid var(--border-hairline); padding-top: 18px; display: flex; flex-direction: column; gap: 10px; font-family: var(--font-mono); font-size: 0.8rem;">
-                        <div><strong style="color: var(--text-muted);">Venue / Context:</strong> <span id="lightbox-venue" style="color: var(--accent-gold);">The Binge Town (Ahmedabad)</span></div>
-                        <div><strong style="color: var(--text-muted);">Location:</strong> <span id="lightbox-location" style="color: var(--text-warm);">Ahmedabad</span></div>
-                        <div><strong style="color: var(--text-muted);">Gear:</strong> <span id="lightbox-gear" style="color: var(--text-warm);">Mirrorless / Pro Mobile</span></div>
-                        <div><strong style="color: var(--text-muted);">Lighting:</strong> <span id="lightbox-lighting" style="color: var(--text-warm);">Ambient Mood</span></div>
+                    <div class="viewer-tag" id="viewer-tag">Occasion</div>
+                    <h3 class="viewer-title" id="viewer-title">Shoot title</h3>
+                    <p class="viewer-note" id="viewer-note">Short shoot note</p>
+
+                    <div class="viewer-specs">
+                        <div class="viewer-spec-row">
+                            <span>Location</span>
+                            <span id="viewer-location">Ahmedabad</span>
+                        </div>
+                        <div class="viewer-spec-row">
+                            <span>Format</span>
+                            <span id="viewer-format" class="tabular">Photo / Reel</span>
+                        </div>
+                        <div class="viewer-spec-row">
+                            <span>Shot on</span>
+                            <span id="viewer-gear">iPhone</span>
+                        </div>
                     </div>
                 </div>
 
-                <div style="margin-top: 30px; display: flex; gap: 12px;">
-                    <a id="lightbox-view-details-link" href="project.html" class="btn-cinema btn-cinema-secondary" style="width: 100%; font-size: 0.78rem; padding: 10px 16px;">
-                        <span>View Series Details</span>
-                        <i data-lucide="arrow-up-right"></i>
+                <div class="viewer-actions">
+                    <a id="viewer-whatsapp-btn" href="#" target="_blank" rel="noopener" class="btn btn-md btn-primary" style="width: 100%;">
+                        <i data-lucide="message-circle" class="icon"></i>
+                        <span>Book a similar shoot</span>
+                    </a>
+                    <a id="viewer-detail-link" href="project.html" class="btn btn-md btn-secondary" style="width: 100%;">
+                        <span>Open full page</span>
+                        <i data-lucide="arrow-up-right" class="icon"></i>
                     </a>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Live AI API Configuration Modal (Modular Drawer) -->
-    <div class="api-config-modal" id="api-modal" role="dialog" aria-modal="true" aria-label="AI API Configuration">
-        <div class="api-modal-overlay" id="api-modal-overlay"></div>
-        <div class="api-modal-card">
-            <button class="modal-close-btn" id="api-modal-close" aria-label="Close dialog">
-                <i data-lucide="x"></i>
-            </button>
-            <h3 class="font-editorial" style="font-size: 1.6rem; color: #fff; margin-bottom: 12px;">Connect Live Photography AI</h3>
-            <p class="font-sans text-secondary" style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 24px;">
-                The Photography Mentor currently runs on our built-in client intelligence recipes. To enable live dynamic conversational critiques and personalized gear analysis, you can plug in your own Google Gemini API key or OpenAI API key.
-            </p>
-
-            <div class="form-group-editorial">
-                <label for="ai-provider-select">Select AI Provider</label>
-                <select id="ai-provider-select" class="form-input-editorial" style="background: #13161c;">
-                    <option value="gemini">Google Gemini API (Recommended)</option>
-                    <option value="openai">OpenAI (GPT-4o)</option>
-                </select>
-            </div>
-
-            <div class="form-group-editorial">
-                <label for="ai-api-key-input">Your API Key (Stored securely in browser LocalStorage)</label>
-                <input type="password" id="ai-api-key-input" class="form-input-editorial" placeholder="Paste your API key here (AIzaSy...)">
-            </div>
-
-            <div style="display: flex; gap: 12px; margin-top: 20px;">
-                <button type="button" class="btn-cinema btn-cinema-primary" id="btn-save-api-key" style="width: 100%;">
-                    <span>Save Key &amp; Enable Live AI</span>
-                </button>
-                <button type="button" class="btn-cinema btn-cinema-secondary" id="btn-clear-api-key" style="width: 50%;">
-                    <span>Clear Key</span>
-                </button>
-            </div>
-            <p class="font-mono text-muted" id="api-save-status" style="font-size: 0.72rem; margin-top: 14px; text-align: center;"></p>
-        </div>
-    </div>
-
-    <!-- Floating WhatsApp Conversion Trigger (Fitts's Law) -->
-    <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20saw%20your%20photography%20portfolio%20and%20would%20like%20to%20book%20a%20celebration%20shoot%20or%20inquire%20about%20your%20services!" target="_blank" class="floating-whatsapp-trigger" id="floating-whatsapp-btn" aria-label="Book on WhatsApp" title="Direct WhatsApp Booking">
-        <i class="fa-brands fa-whatsapp"></i>
-        <span>Book on WhatsApp</span>
-    </a>
-
-    <!-- Central Photography Data -->
     <script src="projects-data.js"></script>
-    <!-- Custom JavaScript Interactions -->
     <script src="script.js"></script>
 </body>
 </html>

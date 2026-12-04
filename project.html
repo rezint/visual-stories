@@ -3,337 +3,191 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Detailed photography series case study by Parth Damor. Exploring low-light ambient setups, emotional celebrations, and directional lighting.">
+    <meta name="description" content="Shoot showcase by Parth Damor — Event photography and celebration reels in Ahmedabad.">
     <meta name="author" content="Parth Damor">
 
-    <title>Photography Case Study | Parth Damor</title>
+    <title>Shoot Details | Parth Damor</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
-
-    <!-- FontAwesome for brand icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
-    
+
     <style>
-        .detail-hero-section {
-            padding: 140px 0 60px;
-            position: relative;
+        .detail-main {
+            padding: 32px 0 64px;
         }
-        .detail-back-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 40px;
-            padding-bottom: 20px;
-            border-bottom: 1px solid var(--border-hairline);
-        }
-        .detail-back-link {
+        .back-link {
             display: inline-flex;
             align-items: center;
-            gap: 10px;
-            font-family: var(--font-mono);
-            font-size: 0.82rem;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
+            gap: 8px;
+            font-size: 14px;
             color: var(--text-secondary);
-            text-decoration: none;
-            transition: color var(--transition-fast);
+            margin-bottom: 24px;
+            transition: color var(--t-fast) var(--ease);
         }
-        .detail-back-link:hover {
-            color: var(--accent-gold);
+        .back-link:hover {
+            color: var(--text-primary);
         }
-        .detail-primary-media-wrapper {
-            position: relative;
-            border-radius: var(--radius-lg);
+        .detail-layout {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 32px;
+            align-items: start;
+        }
+        .detail-media-card {
+            background: var(--bg-deep);
+            border: 1px solid var(--hairline);
+            border-radius: var(--r-card);
             overflow: hidden;
-            border: 1px solid var(--border-gold);
-            background: #000;
-            box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.9);
-            margin-bottom: 60px;
-            max-height: 80vh;
             display: flex;
             align-items: center;
             justify-content: center;
-        }
-        .detail-primary-img {
-            width: 100%;
             max-height: 80vh;
+        }
+        .detail-media-card img,
+        .detail-media-card video {
+            max-width: 100%;
+            max-height: 80vh;
+            width: auto;
+            height: auto;
+            display: block;
             object-fit: contain;
-            display: block;
         }
-        .detail-narrative-grid {
-            display: grid;
-            grid-template-columns: 1.4fr 0.6fr;
-            gap: 50px;
-        }
-        .narrative-card-box {
-            background: var(--bg-surface);
-            border: 1px solid var(--border-hairline);
-            border-radius: var(--radius-md);
-            padding: 36px;
-            margin-bottom: 30px;
-        }
-        .narrative-card-box h3 {
-            font-family: var(--font-editorial);
-            font-size: 1.5rem;
-            color: #fff;
-            margin-bottom: 16px;
+        .detail-sidebar {
+            background: var(--bg-card);
+            border: 1px solid var(--hairline);
+            border-radius: var(--r-card);
+            padding: 24px;
             display: flex;
-            align-items: center;
-            gap: 10px;
+            flex-direction: column;
+            gap: 20px;
         }
-        .narrative-card-box p {
+        .detail-occasion {
+            font-size: 13px;
+            color: var(--accent);
+            font-weight: 500;
+        }
+        .detail-title {
+            font-family: var(--font-display);
+            font-weight: 400;
+            font-size: 32px;
+            line-height: 1.15;
+            color: var(--text-primary);
+            margin-top: 6px;
+        }
+        .detail-note {
+            font-size: 15px;
             color: var(--text-secondary);
-            font-size: 1.05rem;
-            line-height: 1.8;
+            line-height: 1.6;
         }
-        .specs-sidebar-card {
-            background: var(--bg-surface-elevated);
-            border: 1px solid var(--border-gold);
-            border-radius: var(--radius-md);
-            padding: 36px;
-            position: sticky;
-            top: 100px;
-        }
-        .specs-sidebar-title {
-            font-family: var(--font-editorial);
-            font-size: 1.35rem;
-            color: #fff;
-            margin-bottom: 20px;
-            padding-bottom: 14px;
-            border-bottom: 1px solid var(--border-hairline);
-        }
-        .specs-kv-list {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 18px;
-            margin-bottom: 30px;
-        }
-        .specs-kv-item {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-        .specs-kv-key {
-            font-family: var(--font-mono);
-            font-size: 0.72rem;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-        .specs-kv-key i {
-            width: 14px;
-            color: var(--accent-gold);
-        }
-        .specs-kv-val {
-            font-size: 0.98rem;
-            font-weight: 600;
-            color: var(--text-primary);
-        }
-        .gallery-series-section {
-            padding: 60px 0 100px;
-            border-top: 1px solid var(--border-hairline);
-        }
-        .series-gallery-grid {
+        .more-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-            gap: 24px;
-            margin-top: 36px;
-        }
-        .series-photo-card {
-            border-radius: var(--radius-md);
-            overflow: hidden;
-            border: 1px solid var(--border-hairline);
-            background: var(--bg-surface);
-            cursor: pointer;
-            transition: all var(--transition-normal);
-            position: relative;
-        }
-        .series-photo-card:hover {
-            border-color: var(--border-gold);
-            transform: translateY(-4px);
-        }
-        .series-photo-card img {
-            width: 100%;
-            aspect-ratio: 16/10;
-            object-fit: cover;
-            display: block;
-        }
-        .series-photo-info {
-            padding: 18px;
-        }
-        .series-photo-caption {
-            font-size: 0.95rem;
-            font-weight: 600;
-            color: var(--text-primary);
-            margin-bottom: 4px;
-        }
-        .series-photo-tag {
-            font-family: var(--font-mono);
-            font-size: 0.72rem;
-            color: var(--accent-gold);
-            text-transform: uppercase;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
         }
         @media (max-width: 900px) {
-            .detail-narrative-grid {
+            .detail-layout {
                 grid-template-columns: 1fr;
+                gap: 20px;
             }
-            .specs-sidebar-card {
-                position: static;
+            .more-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
             }
         }
     </style>
 </head>
 <body>
 
-    <!-- Film Grain Overlay -->
-    <div class="film-grain-overlay" aria-hidden="true"></div>
-
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
-
-    <!-- Header -->
-    <header class="site-nav scrolled" id="main-header">
-        <div class="container nav-inner">
-            <a href="index.html#hero" class="brand-mark">
-                <span class="brand-name">Parth Damor</span>
-                <span class="brand-tag">Visual Storyteller</span>
-            </a>
-
-            <nav class="nav-links-desktop">
-                <li><a href="index.html#gallery">Visuals</a></li>
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#experience">The Binge Town</a></li>
-                <li><a href="index.html#reviews">Reviews</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="wordmark">Parth Damor</a>
+            <nav aria-label="Primary navigation">
+                <ul class="nav-desktop">
+                    <li><a href="index.html#work">Work</a></li>
+                    <li><a href="index.html#reviews">Reviews</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
             </nav>
-
-            <a href="https://wa.me/919428528001" target="_blank" class="nav-status-badge" style="text-decoration: none;">
-                <span class="status-dot-pulse"></span>
-                <span>Available</span>
-            </a>
+            <div class="header-actions">
+                <a href="https://wa.me/919428528001?text=Hi%20Parth%2C%20I%20want%20to%20book%20a%20shoot." target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+                    <i data-lucide="message-circle" class="icon"></i>
+                    <span>Book a shoot</span>
+                </a>
+            </div>
         </div>
     </header>
 
-    <main>
-        <section class="detail-hero-section">
-            <div class="container">
-                <div class="detail-back-bar">
-                    <a href="index.html#gallery" class="detail-back-link">
-                        <i data-lucide="arrow-left" style="width: 16px;"></i>
-                        <span>Return to Curated Visuals</span>
-                    </a>
-                    <span class="font-mono text-muted" id="detail-date-badge" style="font-size: 0.75rem;">DATE</span>
+    <main class="detail-main">
+        <div class="container">
+            <a href="index.html#work" class="back-link">
+                <i data-lucide="arrow-left" class="icon"></i>
+                <span>Back to all shoots</span>
+            </a>
+
+            <div class="detail-layout">
+                <div class="detail-media-card" id="detail-media-card">
+                    <!-- Dynamic photo or playable reel -->
                 </div>
 
-                <div style="margin-bottom: 30px;">
-                    <span class="section-eyebrow" id="detail-category-badge">PHOTOGRAPHY SERIES</span>
-                    <h1 class="section-headline" id="detail-title" style="margin-bottom: 12px;">Series Title Loading...</h1>
-                    <p class="section-subheadline" id="detail-subtitle">Capturing atmosphere and visual emotion.</p>
-                </div>
-
-                <!-- Primary Media Display -->
-                <div class="detail-primary-media-wrapper" id="detail-media-container">
-                    <img id="detail-primary-image" src="" alt="Main series showcase image" class="detail-primary-img">
-                </div>
-
-                <!-- Narrative Grid -->
-                <div class="detail-narrative-grid">
-                    <!-- Left Column: Story, Technique, Takeaway -->
+                <aside class="detail-sidebar">
                     <div>
-                        <div class="narrative-card-box">
-                            <h3><i data-lucide="compass" style="color: var(--accent-gold); width: 22px;"></i> Visual Context &amp; Challenge</h3>
-                            <p id="detail-story">Loading photographic context...</p>
-                        </div>
+                        <div class="detail-occasion" id="detail-occasion">Occasion</div>
+                        <h1 class="detail-title" id="detail-title">Loading</h1>
+                        <p class="detail-note" id="detail-note" style="margin-top: 12px;"></p>
+                    </div>
 
-                        <div class="narrative-card-box">
-                            <h3><i data-lucide="sliders" style="color: var(--accent-gold); width: 22px;"></i> Technical Workflow &amp; Lighting</h3>
-                            <p id="detail-technique">Loading technical details...</p>
+                    <div class="facts-list" style="margin-top: 0;">
+                        <div class="fact-row" style="grid-template-columns: 96px 1fr;">
+                            <span class="fact-label">Venue</span>
+                            <span class="fact-value" id="detail-location">The Binge Town, Ahmedabad</span>
                         </div>
-
-                        <div class="narrative-card-box">
-                            <h3><i data-lucide="award" style="color: var(--accent-gold); width: 22px;"></i> Core Craft Takeaway</h3>
-                            <p id="detail-takeaway">Loading craft takeaway...</p>
+                        <div class="fact-row" style="grid-template-columns: 96px 1fr;">
+                            <span class="fact-label">Format</span>
+                            <span class="fact-value tabular" id="detail-format">Photo / Reel</span>
+                        </div>
+                        <div class="fact-row" style="grid-template-columns: 96px 1fr;">
+                            <span class="fact-label">Shot on</span>
+                            <span class="fact-value" id="detail-gear">iPhone</span>
                         </div>
                     </div>
 
-                    <!-- Right Column: Specs Sidebar & Direct Booking CTA -->
-                    <aside>
-                        <div class="specs-sidebar-card">
-                            <h3 class="specs-sidebar-title">Exposure &amp; Venue Specs</h3>
-                            
-                            <ul class="specs-kv-list">
-                                <li class="specs-kv-item">
-                                    <span class="specs-kv-key"><i data-lucide="building"></i> Organization / Venue</span>
-                                    <span class="specs-kv-val" id="spec-venue">The Binge Town (Ahmedabad)</span>
-                                </li>
-                                <li class="specs-kv-item">
-                                    <span class="specs-kv-key"><i data-lucide="map-pin"></i> Specific Room / Location</span>
-                                    <span class="specs-kv-val" id="spec-location">Ahmedabad</span>
-                                </li>
-                                <li class="specs-kv-item">
-                                    <span class="specs-kv-key"><i data-lucide="camera"></i> Camera &amp; Optics</span>
-                                    <span class="specs-kv-val" id="spec-gear">Mirrorless / Prime</span>
-                                </li>
-                                <li class="specs-kv-item">
-                                    <span class="specs-kv-key"><i data-lucide="sun"></i> Lighting Environment</span>
-                                    <span class="specs-kv-val" id="spec-lighting">Ambient Mood</span>
-                                </li>
-                                <li class="specs-kv-item">
-                                    <span class="specs-kv-key"><i data-lucide="user"></i> Role</span>
-                                    <span class="specs-kv-val" id="spec-role">Lead Photographer</span>
-                                </li>
-                            </ul>
-
-                            <a href="" id="spec-whatsapp-cta" target="_blank" class="btn-cinema btn-cinema-primary" style="width: 100%; padding: 14px 18px; font-size: 0.8rem;">
-                                <i data-lucide="message-square"></i>
-                                <span>Discuss Similar Shoot</span>
-                            </a>
-                        </div>
-                    </aside>
-                </div>
+                    <a id="detail-whatsapp-btn" href="#" target="_blank" rel="noopener" class="btn btn-md btn-primary" style="width: 100%;">
+                        <i data-lucide="message-circle" class="icon"></i>
+                        <span>Book a similar shoot</span>
+                    </a>
+                </aside>
             </div>
-        </section>
-
-        <!-- Series Gallery Section -->
-        <section class="gallery-series-section" id="series-gallery-section">
-            <div class="container">
-                <div class="section-header-editorial" style="margin-bottom: 24px;">
-                    <span class="section-eyebrow">Extended Captures</span>
-                    <h2 class="section-headline" style="font-size: 2.2rem;">Frames from this Series</h2>
-                </div>
-
-                <div class="series-gallery-grid" id="series-gallery-grid">
-                    <!-- Populated dynamically -->
-                </div>
-            </div>
-        </section>
+        </div>
     </main>
 
-    <!-- Footer -->
-    <footer class="site-footer">
+    <section class="section" style="border-top: 1px solid var(--hairline); border-bottom: none;">
         <div class="container">
-            <div class="footer-bottom-bar">
-                <p>&copy; 2026 Parth Damor. All Photography Reserved.</p>
-                <p>Location: Ahmedabad, Gujarat, India</p>
+            <div class="section-head">
+                <div>
+                    <h2 class="section-title">More shoots</h2>
+                </div>
+            </div>
+            <div class="more-grid" id="more-shoots-grid">
+                <!-- Dynamic -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer" style="border-top: 1px solid var(--hairline);">
+        <div class="container footer-inner">
+            <span>Parth Damor · Event photography &amp; reels · Ahmedabad</span>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/i_am_parth_damor" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://wa.me/919428528001" target="_blank" rel="noopener">WhatsApp</a>
             </div>
         </div>
     </footer>
 
-    <!-- Central Data & Script -->
     <script src="projects-data.js"></script>
     <script src="project-detail.js"></script>
 </body>
