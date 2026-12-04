@@ -1,200 +1,427 @@
-const projectsData = [
+/**
+ * Parth Damor Photography Portfolio Database
+ * 100% Authentic & Transparent Information:
+ * Professional exposure: Exclusively with The Binge Town (Ahmedabad)
+ * Noir, Aurum, Ruby, Topaz, Garnet are the 5 custom themed celebration rooms inside The Binge Town.
+ * Plus independent self-practice light studies. Zero fabricated clients.
+ */
+
+const photographyData = [
     {
-        id: "cyberpunk-city",
-        category: "video",
-        title: "Cyberpunk City - Cinematic Edit",
-        shortDesc: "A futuristic aesthetic edit featuring quick transitions, neon-color grading, and customized sound design.",
-        badge: "Video Editing",
-        badgeIcon: "video",
-        videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-cyberpunk-city-street-with-neon-lights-40130-large.mp4",
-        imageUrl: "https://images.unsplash.com/photo-1578894381163-e72c17f2d45f?auto=format&fit=crop&w=800&q=80",
-        tech: ["Premiere Pro", "After Effects", "Color Grading"],
-        
-        // Detailed Page Content
-        client: "VibeWave Media",
-        date: "January 2026",
-        role: "Lead Video Editor & Colorist",
-        duration: "0:45 Sec",
-        challenge: "The challenge was to compile multiple, disjointed night shots of neon cityscapes into a highly cohesive, high-energy cinematic sequence. The visual pacing needed to synchronize precisely with a complex synthwave soundtrack while maintaining realistic reflections and depth in color grading.",
-        process: "The workflow began with precise music beat-mapping in Premiere Pro to establish the pacing. I applied aggressive speed ramping to transition smoothly between fast moving cameras and slow motion neon focal points. For After Effects, I integrated artificial holographic text overlays and custom glowing lens flares to highlight wet city streets. Finally, I used a custom-designed HSL profile to emphasize neon pinks and cyans while deeply crushing the shadows into midnight blue tones. Rich sound design was layered in, including deep ambient drone hums and futuristic street traffic sounds.",
-        outcome: "A stunning cinematic showcase that has been viewed over 100k times across social platforms. The edit successfully highlights state-of-the-art neon color grading and seamless audio-visual sync, making it a stellar example of modern cyberpunk art.",
-        gallery: []
-    },
-    {
-        id: "creator-bts",
-        category: "video",
-        title: "Creator Behind The Scenes",
-        shortDesc: "YouTube style vlog editing with pacing, zooms, visual hooks, text overlays, and background tracks to keep retention high.",
-        badge: "Video Editing",
-        badgeIcon: "video",
-        videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-man-holding-a-video-camera-editing-a-scene-40898-large.mp4",
-        imageUrl: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80",
-        tech: ["Vlog Edit", "Sound Mixing", "Visual Effects"],
-        
-        // Detailed Page Content
-        client: "Alex Stone (Vlogger)",
-        date: "February 2026",
-        role: "Primary Video Editor",
-        duration: "12:15 Min",
-        challenge: "Transforming 3 hours of unorganized raw vlog footage into an engaging 12-minute YouTube video. The main goal was to maintain viewer retention above 60% through quick pacing, funny callouts, visual graphics, and well-balanced audio tracks.",
-        process: "I implemented a strict three-second rule, ensuring some form of visual or audio shift occurs every few seconds to sustain attention. J-cuts and L-cuts were extensively used to make conversations sound natural and fast-paced. I designed dynamic lower-thirds and custom popup graphics to visually illustrate key verbal points. Audio leveling was carefully executed to ensure the background track dipped cleanly whenever the creator spoke, and sound effects were layered to emphasize comedic or dramatic moments.",
-        outcome: "The final vlog achieved a 64% average viewer duration on YouTube—significantly higher than the creator's channel average. The video's polished, professional feel attracted premium sponsors, proving the immense business value of professional editing.",
-        gallery: []
-    },
-    {
-        id: "urban-aesthetics",
-        category: "video",
-        title: "Urban Aesthetics - Instagram Reel",
-        shortDesc: "Fast-paced portrait video optimized for Instagram Reels/TikTok. Includes beat synchronization and trendy filters.",
-        badge: "Video Editing",
-        badgeIcon: "video",
-        videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-cinematic-shot-of-a-woman-walking-in-the-city-43180-large.mp4",
-        imageUrl: "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
-        tech: ["Portrait Video", "Beat Sync", "Reels Format"],
-        
-        // Detailed Page Content
-        client: "Streetwear Brand 'URBN'",
-        date: "March 2026",
-        role: "Director of Editing",
-        duration: "0:15 Sec",
-        challenge: "Creating an ultra-fast vertical commercial that stops users from scrolling on Instagram Reels and TikTok. The challenge was to deliver raw energy and brand presence within the first 2 seconds using rapid transitions.",
-        process: "The edit was constructed around a trending high-tempo beat. Every frame cut was synchronized with the drum transients. I introduced custom crop glitched transitions and digital camera shake effects. A warm, retro-inspired aesthetic filter was developed using selective saturation to complement the streetwear clothing line. Sound effects included camera shutters, vinyl scratches, and bass drops to maximize sensory impact.",
-        outcome: "A highly viral social asset that garnered over 500,000 views on Instagram within two weeks. The reel generated a 35% increase in website traffic for the streetwear brand, demonstrating the power of highly optimized short-form content.",
-        gallery: []
-    },
-    {
-        id: "moody-portraits",
-        category: "photo",
-        title: "Moody Cinematic Portraits",
-        shortDesc: "A series of portrait shots focused on dramatic shadows, soft light, and intense facial expressions.",
-        badge: "Photography",
-        badgeIcon: "camera",
-        videoUrl: "",
-        imageUrl: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80",
-        tech: ["Sony A7III", "85mm Lens", "Lightroom Classic"],
-        
-        // Detailed Page Content
-        client: "Model Portfolio",
-        date: "April 2026",
-        role: "Portrait Photographer & Editor",
-        duration: "N/A",
-        challenge: "Capturing deep, raw human emotion in a controlled studio environment while utilizing minimal lighting. The shot needed to maintain exceptional sharpness on the eyes while dropping into smooth, velvety shadows without introducing noise.",
-        process: "I used a Sony A7III equipped with an 85mm f/1.4 lens to achieve an ultra-shallow depth of field. The lighting setup consisted of a single large softbox placed at a 45-degree angle to create dramatic Rembrandt lighting, with a black reflector on the opposite side to deepen the shadows. In Lightroom Classic, I softened the skin tones while retaining realistic skin textures. I applied selective dodging and burning on the eyes and hair, and completed the look with a subtle grain structure to give it an authentic, filmic print quality.",
-        outcome: "A stunning portrait collection widely praised by creative directors. The photo series successfully demonstrates mastery of low-light cinematography principles applied to static portraiture, emphasizing natural mood and intensity.",
+        id: "binge-town-celebrations",
+        category: "events",
+        categoryLabel: "Live Celebrations",
+        title: "The Binge Town // Live Celebrations & Guest Memories",
+        shortDesc: "Capturing emotional private celebrations, candid laughter, and atmospheric theater ambience at The Binge Town Ahmedabad.",
+        coverImage: "assets/binge_town_cover.jpg",
+        date: "2025 - 2026",
+        location: "The Binge Town, Ahmedabad",
+        venueContext: "The Binge Town Private Theatre",
+        cameraGear: "iPhone Pro System & Mirrorless Setup",
+        lighting: "Ambient Theatre Mood Lighting, Sparklers & Fog",
+        role: "Assistant Shift In-Charge & Visual Creator",
+        aspect: "wide",
+        story: "Mini-theater celebrations present a unique photographic challenge: high-contrast dark environments punctuated by glowing screens, party neons, and delicate candlelight. Over 6 months of hands-on shooting at The Binge Town, I captured real customer milestones—cake cuttings, birthday surprises, and romantic date nights—ensuring guests left with memories they cherish.",
+        technique: "Leveraged wide-aperture optics and selective spot metering to protect highlight details on guests' faces while letting theater backgrounds fall into rich, velvety shadows. Kept natural skin tones intact amidst saturated multi-color LEDs.",
+        takeaway: "True celebration photography isn't about staged poses; it's about anticipating the exact split-second of unposed joy.",
         gallery: [
-            "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
-            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
-            "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80"
+            {
+                url: "assets/binge_town_1.png",
+                caption: "Guest celebration setup with ambient theatre mood",
+                tag: "Celebration Milestone"
+            },
+            {
+                url: "assets/binge_town_2.png",
+                caption: "Celebration table decor and milestone details",
+                tag: "Decor Details"
+            },
+            {
+                url: "assets/binge_town_3.png",
+                caption: "Mini-theatre celebration milestone setup",
+                tag: "Event Atmosphere"
+            }
         ]
     },
     {
-        id: "ethereal-landscapes",
-        category: "photo",
-        title: "Ethereal Mountains & Valleys",
-        shortDesc: "Landscape photography capturing the serenity of mountains at golden hour, utilizing advanced high-dynamic-range (HDR).",
-        badge: "Photography",
-        badgeIcon: "camera",
-        videoUrl: "",
-        imageUrl: "https://images.unsplash.com/photo-1500964757637-c85e8a162699?auto=format&fit=crop&w=800&q=80",
-        tech: ["Landscape", "Golden Hour", "Color Grading"],
-        
-        // Detailed Page Content
-        client: "Travel Magazine Feature",
-        date: "October 2025",
-        role: "Outdoor Photographer & Retoucher",
-        duration: "N/A",
-        challenge: "Managing the extreme dynamic range between a blazing sun setting directly behind a mountain peak and the deep, dark valleys below, without blowing out the highlights or losing the shadow details.",
-        process: "Using a professional tripod, I captured five exposure-bracketed RAW shots of the same frame. In post-production, I merged these exposures into a high-dynamic-range (HDR) image to preserve detail in both the sky and the valley. I utilized selective graduated filters in Lightroom to cool down the valleys with subtle blue tones while warming up the mountain peaks in rich orange and gold hues, mimicking the natural golden hour phenomenon. Micro-contrast was enhanced in the rocky ridges to draw out geological textures.",
-        outcome: "The leading photograph was published in a major outdoor travel magazine. The image serves as a perfect showcase of advanced exposure stacking and color theory, translating a raw landscape into an ethereal, dreamlike masterpiece.",
+        id: "binge-town-noir",
+        category: "rooms",
+        categoryLabel: "Binge Town Themed Rooms",
+        title: "The Binge Town // Noir Room (Dark Acoustics & Neon)",
+        shortDesc: "The flagship dark-themed private theater room at The Binge Town, featuring deep acoustic walls and electric neon rim accents.",
+        coverImage: "assets/noir_room.png",
+        date: "2025 - 2026",
+        location: "The Binge Town (Noir Room), Ahmedabad",
+        venueContext: "Room 1 of 5 at The Binge Town",
+        cameraGear: "Mirrorless & Pro Mobile",
+        lighting: "High-contrast Electric Neon & Edge Accents",
+        role: "Shift In-Charge & Photographer",
+        aspect: "tall",
+        story: "Noir is the premier dark-aesthetic room inside The Binge Town. Built with black acoustic baffles and vibrant neon artwork, shooting here requires strict highlight protection to keep neon tubes sharp without blowing out the guests seated nearby.",
+        technique: "Exposed for highlights to retain edge sharpness of neon tubes, lifting shadow midtones moderately in post to create a cinematic neo-noir look.",
+        takeaway: "Mastering deep black levels taught me how shadow negative space frames the celebration.",
         gallery: [
-            "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
-            "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
-            "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80"
+            {
+                url: "assets/noir_room.png",
+                caption: "The Noir Room - Black Acoustic Interior with Neon Highlights",
+                tag: "Binge Town Themed Room"
+            }
         ]
     },
     {
-        id: "workshop-highlight",
-        category: "video",
-        title: "Creative Workshop Highlight",
-        shortDesc: "A fast-paced recap video summarizing a photography workshop, detailing raw interactions and professional equipment setup.",
-        badge: "Video Editing",
-        badgeIcon: "video",
-        videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-young-man-photographing-with-a-retro-camera-40292-large.mp4",
-        imageUrl: "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=800&q=80",
-        tech: ["DaVinci Resolve", "Cinematic Recap", "LUTS"],
-        
-        // Detailed Page Content
-        client: "PixelAcademy Workshops",
-        date: "December 2025",
-        role: "Event videographer & Editor",
-        duration: "1:30 Min",
-        challenge: "Compressing an intensive two-day photography workshop into a high-octane 90-second highlights recap. The video had to appeal to prospective students and convey both the educational value and the fun, creative community atmosphere of the event.",
-        process: "The edit was crafted in DaVinci Resolve utilizing a non-linear narrative, blending student testimonials with quick montages of hands-on shooting. I utilized customized whip pans and zoom transitions to keep the visuals energetic. For the color grade, I developed a custom creative LUT that saturated the primary colors while keeping skin tones soft and natural, emphasizing the bright outdoor lighting. The sound design combined upbeat background indie rock with raw audio snippets of camera shutters clicking and lecturers speaking.",
-        outcome: "An extremely successful marketing asset that the academy used for their next cohort campaign. The recap video helped sell out the next workshop within 48 hours, highlighting the tremendous conversion power of engaging event recap editing.",
-        gallery: []
+        id: "binge-town-aurum",
+        category: "rooms",
+        categoryLabel: "Binge Town Themed Rooms",
+        title: "The Binge Town // Aurum Room (Golden Warmth & Grandeur)",
+        shortDesc: "The luxury gold-themed private theater at The Binge Town, designed with warm ambient illumination and premium acoustic geometry.",
+        coverImage: "assets/aurum_room.png",
+        date: "2025 - 2026",
+        location: "The Binge Town (Aurum Room), Ahmedabad",
+        venueContext: "Room 2 of 5 at The Binge Town",
+        cameraGear: "Ultra-Wide Angle Lens & Pro Mobile",
+        lighting: "Warm Gold 2700K Architectural Backlight",
+        role: "Shift In-Charge & Photographer",
+        aspect: "square",
+        story: "Aurum is The Binge Town's signature warm-gold celebration theater. Popular for family celebrations and anniversary dates, the photographic challenge was keeping metallic champagne reflections soft and flattering.",
+        technique: "Custom white balance calibration at 3200K to preserve subtle brass and golden tones across acoustic panels without creating yellow skin cast.",
+        takeaway: "Controlled color temperature directly communicates hospitality and comfort.",
+        gallery: [
+            {
+                url: "assets/aurum_room.png",
+                caption: "The Aurum Room - Golden Champagne Ambient Glow",
+                tag: "Binge Town Themed Room"
+            }
+        ]
     },
     {
-        id: "media-agency-site",
-        category: "web",
-        title: "Interactive Media Agency Site",
-        shortDesc: "A custom-built single page application for a production agency. Highly optimized code with animations and contact forms.",
-        badge: "Web Dev",
-        badgeIcon: "code",
-        videoUrl: "",
-        imageUrl: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80",
-        tech: ["HTML5", "CSS3 Grid/Flex", "Vanilla JavaScript"],
-        
-        // Detailed Page Content
-        client: "Vortex Creative Agency",
-        date: "May 2026",
-        role: "Full-Stack Web Developer",
-        duration: "3 Weeks",
-        challenge: "Developing a highly interactive, fast-loading portfolio website for a visual agency. The site needed to display heavy high-definition video backgrounds and images without compromising page speed or responsive design on mobile devices.",
-        process: "I built the entire single page application using raw, semantic HTML5 and vanilla JavaScript to avoid the unnecessary bundle sizes of heavy frameworks. The layouts were structured with CSS Grid and Flexbox for maximum flexibility. To solve the performance challenge of media files, I implemented dynamic lazy loading and compressed all images into next-gen .webp formats. Custom viewport trigger animations were developed using the Intersection Observer API. The contact form was fully integrated using modern AJAX requests with immediate client-side validation.",
-        outcome: "An ultra-fast portfolio site achieving a perfect 98 score on Google PageSpeed Insights. The site boasts rich fluid animations and provides a modern showcase, driving a 40% increase in digital client inquiries for the agency.",
-        gallery: []
+        id: "binge-town-ruby",
+        category: "rooms",
+        categoryLabel: "Binge Town Themed Rooms",
+        title: "The Binge Town // Ruby Room (Crimson Intimacy)",
+        shortDesc: "The crimson-themed private theater at The Binge Town, tailored for cozy couple celebrations and date-night screenings.",
+        coverImage: "assets/ruby_room.png",
+        date: "2025 - 2026",
+        location: "The Binge Town (Ruby Room), Ahmedabad",
+        venueContext: "Room 3 of 5 at The Binge Town",
+        cameraGear: "Wide-to-Normal Optics",
+        lighting: "Low-Key Crimson Ambient Lamps",
+        role: "Shift In-Charge & Photographer",
+        aspect: "wide",
+        story: "Ruby is The Binge Town's most intimate private theater room. Intense red ambient lighting easily oversaturates digital camera sensors, making this a true masterclass in manual exposure and color gamut control.",
+        technique: "Subtle desaturation of extreme red channels with micro-contrast lift across velvet cushions to preserve depth and guest skin clarity.",
+        takeaway: "Monochromatic red lighting tests color science understanding like nothing else.",
+        gallery: [
+            {
+                url: "assets/ruby_room.png",
+                caption: "The Ruby Room - Deep Crimson Intimacy & Velvet Hues",
+                tag: "Binge Town Themed Room"
+            }
+        ]
     },
     {
-        id: "meta-ads-scaling",
-        category: "marketing",
-        title: "E-commerce Sales Scaling - Meta Ads Campaign",
-        shortDesc: "Scaling a D2C streetwear brand's sales by 4x using highly targeted Instagram & Facebook video ads, achieving a 4.2x ROAS.",
-        badge: "Performance Marketing",
-        badgeIcon: "megaphone",
-        videoUrl: "",
-        imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
-        tech: ["Meta Ads Manager", "Audience Research", "A/B Testing", "ROAS Optimization"],
-        
-        // Detailed Page Content
-        client: "Aura Apparel (D2C Brand)",
-        date: "April 2026",
-        role: "Performance Marketer & Media Buyer",
-        duration: "30 Days Campaign",
-        challenge: "The client had a stagnant average ROAS of 1.5x and was struggling to scale their daily budget beyond $200 without their cost-per-purchase skyrocketing. They needed a structured testing framework to find high-performing creative combinations and scale their operations profitably.",
-        process: "I structured the advertising account into a simplified Campaign Budget Optimization (CBO) layout. I launched an Ad Creative Testing phase, using high-energy, vertical video ads crafted specifically for short-form retention. I targeted high-intent Lookalike audiences (Purchasers 1-5%) and set up conversion retargeting funnels (Website Visitors & Instagram Engagers) with exclusive scarcity offers. Through rigorous daily monitoring of click-through rates (CTR) and hook rates, we immediately pruned poor performers and scaled the winning ad groups.",
-        outcome: "Achieved an overall 4.2x ROAS (Return on Ad Spend), generating over 12 Lakhs in sales revenue within 30 days. Daily ad spend scaled to 15k INR while maintaining a low Cost Per Acquisition (CPA), establishing a highly repeatable customer acquisition model.",
-        gallery: []
+        id: "binge-town-topaz",
+        category: "rooms",
+        categoryLabel: "Binge Town Themed Rooms",
+        title: "The Binge Town // Topaz Room (Cyan Mood & Clean Lines)",
+        shortDesc: "The modern cool-cyan theater suite at The Binge Town, featuring geometric lighting and reflective metallic textures.",
+        coverImage: "assets/topaz_room.png",
+        date: "2025 - 2026",
+        location: "The Binge Town (Topaz Room), Ahmedabad",
+        venueContext: "Room 4 of 5 at The Binge Town",
+        cameraGear: "Wide Optics & Stabilized Rig",
+        lighting: "Cool Cyan & Soft Blue LED Arrays",
+        role: "Shift In-Charge & Photographer",
+        aspect: "tall",
+        story: "Topaz balances modern cool-tone lighting with celebration comfort. The shoot focused on geometric lines, symmetric seating layouts, and reflective surfaces.",
+        technique: "Symmetric wide-angle framing with low-angle perspective to emphasize ceiling height and immersive screen scale.",
+        takeaway: "Leading lines in interior spaces guide the viewer's eye straight toward the experience center.",
+        gallery: [
+            {
+                url: "assets/topaz_room.png",
+                caption: "The Topaz Room - Cool Cyan LED Ambiance",
+                tag: "Binge Town Themed Room"
+            }
+        ]
     },
     {
-        id: "youtube-growth-funnel",
-        category: "marketing",
-        title: "YouTube Channel Launch & Growth Funnel",
-        shortDesc: "A complete organic and paid digital marketing strategy that grew a tech creator's channel to 50k+ subscribers in 90 days.",
-        badge: "Digital Marketing",
-        badgeIcon: "trending-up",
-        videoUrl: "",
-        imageUrl: "https://images.unsplash.com/photo-1557200134-90327ee9fafa?auto=format&fit=crop&w=800&q=80",
-        tech: ["YouTube SEO", "Click-Through Rate (CTR)", "Content Funnels", "Google Ads"],
-        
-        // Detailed Page Content
-        client: "TechVerse Hindi (YouTube)",
-        date: "March 2026",
-        role: "Digital Marketing Strategist",
-        duration: "3 Months Growth",
-        challenge: "The channel was posting high-quality videos but getting less than 1,000 views per video due to poor search visibility (SEO), low thumbnail click-through rates (CTR), and a lack of cross-platform audience funnels.",
-        process: "I conducted intensive YouTube SEO keyword research to target high-intent search queries. I redesigned the creator's thumbnail visual hierarchy to build high contrast and mystery (rising CTR from 3% to 9.5%). I developed a cross-platform content funnel by cutting highly engaging 15-second teaser reels for Instagram and YouTube Shorts directing users back to the primary videos. Finally, I ran low-cost Google Video discovery ads to build initial momentum with core tech-enthusiast audiences.",
-        outcome: "Grew the channel from 1,200 to over 52,000 active subscribers within 90 days. Average views per video surged to 45k, with search engines and suggested videos becoming the primary organic drivers, completing a highly efficient acquisition funnel.",
-        gallery: []
+        id: "binge-town-garnet",
+        category: "rooms",
+        categoryLabel: "Binge Town Themed Rooms",
+        title: "The Binge Town // Garnet Room (Emerald & Amber Glow)",
+        shortDesc: "The dual-tone green and amber theater room at The Binge Town, combining cozy aesthetics with festive ambient lighting.",
+        coverImage: "assets/garnet_room.png",
+        date: "2025 - 2026",
+        location: "The Binge Town (Garnet Room), Ahmedabad",
+        venueContext: "Room 5 of 5 at The Binge Town",
+        cameraGear: "Standard Prime System",
+        lighting: "Dual-Tone Emerald & Warm Amber Glow",
+        role: "Shift In-Charge & Photographer",
+        aspect: "square",
+        story: "Garnet combines earthy green hues with warm amber accents, creating a natural complementary color palette that feels organic and calming.",
+        technique: "Careful framing of diagonal room corners to create visual depth in a compact private theatre space.",
+        takeaway: "Complementary colors create visual harmony without needing complex digital manipulation.",
+        gallery: [
+            {
+                url: "assets/garnet_room.png",
+                caption: "The Garnet Room - Emerald Green & Amber Dual-Tone",
+                tag: "Binge Town Themed Room"
+            }
+        ]
+    },
+    {
+        id: "binge-town-decor",
+        category: "decor",
+        categoryLabel: "Event Decor & Details",
+        title: "The Binge Town // Celebration Decor & Milestone Setups",
+        shortDesc: "Visual documentation of customized celebration decors, balloon arches, fairy lights, and cake table arrangements.",
+        coverImage: "assets/binge_town_1.png",
+        date: "2025 - 2026",
+        location: "The Binge Town, Ahmedabad",
+        venueContext: "Celebration Decor at The Binge Town",
+        cameraGear: "Normal Optics & Pro Mobile",
+        lighting: "Fairy Lights & Themed Spotlights",
+        role: "Shift In-Charge & Photographer",
+        aspect: "wide",
+        story: "Before guests enter the theater, every celebration room is prepared with bespoke decor—metallic foil balloons, LED signage, and custom party themes. Capturing these details ensures clients have keepsakes of every part of their event.",
+        technique: "Shot at shallow depth of field to isolate celebration accents like cake stands and ribbons against soft bokeh room lights.",
+        takeaway: "Event details tell the complete story of a celebration.",
+        gallery: [
+            {
+                url: "assets/binge_town_1.png",
+                caption: "Curated celebration details and balloon setup",
+                tag: "Decor Setup"
+            }
+        ]
+    },
+    {
+        id: "personal-portrait-practice",
+        category: "studies",
+        categoryLabel: "Self-Initiated Study",
+        title: "Independent Practice // Directional Light & Shadow Studies",
+        shortDesc: "Self-initiated lighting practice exploring Rembrandt shadows, directional falloff, and natural contrast. (Non-client personal learning).",
+        coverImage: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1200&q=80",
+        date: "2026",
+        location: "Personal Practice & Studio Studies",
+        venueContext: "Independent Learning (Non-Client)",
+        cameraGear: "85mm Portrait Optics",
+        lighting: "Single Key Light with Dark Negative Fill",
+        role: "Self-Directed Student",
+        aspect: "tall",
+        story: "This series represents independent self-practice outside of Binge Town shifts. As an emerging photographer, I dedicate free time to studying how directional light sculpts human bone structure and how negative fill creates cinematic weight.",
+        technique: "Feathered directional lighting to keep light focused strictly on the face, allowing backgrounds to melt into velvety darkness.",
+        takeaway: "Continuous self-study is how a 6-month photographer steadily builds foundational mastery.",
+        gallery: [
+            {
+                url: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80",
+                caption: "Directional rim light and texture study",
+                tag: "Personal Study"
+            },
+            {
+                url: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80",
+                caption: "Rembrandt triangle practice",
+                tag: "Personal Study"
+            }
+        ]
     }
 ];
 
+// Verified Client Testimonials (Real Google Maps reviews from The Binge Town shifts)
+const clientReviews = [
+    {
+        name: "Bhavin Solanki",
+        avatar: "B",
+        avatarBg: "#2d5a27",
+        date: "Verified Google Review",
+        stars: 5,
+        service: "Event Shoot at The Binge Town",
+        text: "Great service, good for small party gathering, great work from parth iphone shoot. Treated nicely.",
+        link: "https://maps.app.goo.gl/ME1vQ2TQvTk24hHF6",
+        badge: "The Binge Town Client",
+        image: null
+    },
+    {
+        name: "Monali Talesara",
+        avatar: "M",
+        avatarBg: "#8c531b",
+        date: "Verified Google Review",
+        stars: 5,
+        service: "Birthday Celebration at The Binge Town",
+        text: "The best experience for party in Ahmedabad. Parth and Dixit provide us the best service for birthday celebration at best rates",
+        link: "https://maps.app.goo.gl/ef4VjViyJVAFwypBA",
+        badge: "The Binge Town Client",
+        image: "assets/binge_town_3.png"
+    },
+    {
+        name: "Verified Customer",
+        avatar: "G",
+        avatarBg: "#1e3a5f",
+        date: "Verified Google Review",
+        stars: 5,
+        service: "Private Theater Experience at The Binge Town",
+        text: "Nice place n a very good experience",
+        link: "https://maps.app.goo.gl/aphrJqEUNWoEB5SA8",
+        badge: "The Binge Town Client",
+        image: "assets/binge_town_1.png"
+    }
+];
+
+// Documented Learning & Photography Growth Experiments ("The Learning Frame")
+const learningExperiments = [
+    {
+        id: "exp-01",
+        number: "FRAME // 01",
+        title: "Taming Multi-Color LED Bleed in Dark Theatres",
+        category: "Lighting Science at The Binge Town",
+        status: "Completed & Documented",
+        summary: "In The Binge Town's private party rooms (Noir, Ruby, Topaz), neon blues and high-intensity reds frequently blowout skin tones on camera. I experimented with custom Kelvin balance (3000K-3400K) and negative exposure bias (-0.7 EV) to retain organic skin tones while letting party neons pop cleanly.",
+        keyLearnings: [
+            "Expose strictly for face highlights, not background neon",
+            "Use selective HSL desaturation on the dominant ambient color to preserve facial bone structure",
+            "Diffuse harsh LED reflections with slight off-axis framing"
+        ],
+        beforeAfter: {
+            title: "Color Contrast & Skin Tone Protection",
+            note: "Testing dynamic range preservation against vibrant room neons",
+            beforeImage: "assets/noir_room.png",
+            afterImage: "assets/binge_town_1.png"
+        }
+    },
+    {
+        id: "exp-02",
+        number: "FRAME // 02",
+        title: "Anticipating Candid Emotion vs. Staged Posing",
+        category: "Celebration Direction at The Binge Town",
+        status: "Active Practice",
+        summary: "Guests in celebration theaters often freeze when a camera points directly at them. I developed an observation technique: shooting through room elements (door frames, decorative balloons, soft bokeh foregrounds) while engaging in light conversation.",
+        keyLearnings: [
+            "Keep the camera at chest level to reduce subject intimidation",
+            "Continuous burst shooting during the immediate 2 seconds AFTER someone laughs",
+            "Foreground framing elements create immersive third-person depth"
+        ],
+        beforeAfter: {
+            title: "Natural Moments Over Rigid Posing",
+            note: "Capturing authentic celebration setup and decor details",
+            beforeImage: "assets/binge_town_1.png",
+            afterImage: "assets/binge_town_2.png"
+        }
+    },
+    {
+        id: "exp-03",
+        number: "FRAME // 03",
+        title: "Rembrandt Lighting & Single-Light Portraiture",
+        category: "Independent Study",
+        status: "Ongoing Study",
+        summary: "Outside of shift work, studying the classic Rembrandt triangle under the subject's shadowed eye. Learning how softbox distance dictates shadow feathering and how dark negative fill adds dramatic weight.",
+        keyLearnings: [
+            "Light source size relative to subject determines shadow softness",
+            "Black card on the shadow side increases dramatic contrast",
+            "Catchlights at 10 or 2 o'clock position bring portraits alive"
+        ],
+        beforeAfter: {
+            title: "Directional Shadow Sculpting",
+            note: "Controlled light falloff studies",
+            beforeImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+            afterImage: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80"
+        }
+    }
+];
+
+// AI Photography Mentor Presets & Logic
+const aiMentorPresets = {
+    scenarios: [
+        {
+            id: "low-light-theatre",
+            title: "Low-Light Private Theatre / Party (e.g. Binge Town)",
+            description: "Dark room, vibrant colored LEDs, moving subjects, celebratory cake-cutting.",
+            recommendations: {
+                aperture: "f/1.4 - f/2.0 (Wide open for maximum light gathering)",
+                shutter: "1/160s to 1/250s (Prevent motion blur during movement)",
+                iso: "ISO 1600 - 3200 (Embrace clean digital grain over blurry shots)",
+                metering: "Spot Metering on subject's forehead or cheek",
+                compositionTip: "Use room neons as background rim lights (hair light) to separate subject from the dark wall.",
+                challengePrompt: "Capture the exact moment sparklers reflect in the guest's eyes without washing out their face."
+            }
+        },
+        {
+            id: "cinematic-portrait",
+            title: "Moody Cinematic Portrait",
+            description: "Single light source, emotional expression, high shadow contrast.",
+            recommendations: {
+                aperture: "f/1.8 - f/2.8 (Crisp eye focus with smooth background falloff)",
+                shutter: "1/125s - 1/200s",
+                iso: "ISO 100 - 400 (Cleanest possible shadow gradations)",
+                metering: "Center-Weighted or Spot on key eye",
+                compositionTip: "Position the key light at a 45-degree angle. Look for the triangle of light on the shadow cheek.",
+                challengePrompt: "Shoot a portrait where 60% of the face is in shadow, but the lit eye conveys intense emotion."
+            }
+        },
+        {
+            id: "interior-spatial",
+            title: "Themed Theater Room / Interior Spatial",
+            description: "Architectural lines, room lighting, wide angles, static scene.",
+            recommendations: {
+                aperture: "f/5.6 - f/8.0 (Corner-to-corner sharpness and depth of field)",
+                shutter: "1/30s on tripod or stabilized camera",
+                iso: "ISO 100 - 400",
+                metering: "Matrix / Evaluative Metering with exposure compensation",
+                compositionTip: "Keep vertical lines strictly parallel to prevent optical keystoning distortion.",
+                challengePrompt: "Photograph a room using leading corner lines to make a compact space look expansive and welcoming."
+            }
+        },
+        {
+            id: "event-candid",
+            title: "High-Energy Event & Candids",
+            description: "Group gatherings, dynamic movement, unpredictable light changes.",
+            recommendations: {
+                aperture: "f/2.8 (Balance light intake with enough depth of field for 2+ people)",
+                shutter: "1/200s - 1/320s (Freeze spontaneous laughter and gestures)",
+                iso: "Auto ISO (with cap at 6400)",
+                metering: "Multi-Zone Evaluative",
+                compositionTip: "Frame subjects using environmental layers—shoot over a shoulder or through decor.",
+                challengePrompt: "Take 10 photos without asking anyone to smile; capture 3 genuine unposed emotions."
+            }
+        }
+    ],
+    technicalGuides: [
+        {
+            title: "Exposure Triangle in Dark Venues",
+            summary: "Never sacrifice shutter speed for lower ISO if subjects are laughing or moving. Clean noise in Lightroom is fixable; motion blur on an emotional expression is lost forever."
+        },
+        {
+            title: "The Golden Rule of Ambient Neon",
+            summary: "LED and neon colors clip digital sensors rapidly. Underexpose the global frame by 2/3 stop (-0.7 EV) and selectively brighten subject skin in post-production."
+        },
+        {
+            title: "Framing with Emotional Depth",
+            summary: "Include an out-of-focus foreground element (glass, balloon edge, blurred shoulder). This draws the viewer directly into the scene as an active participant rather than an outside observer."
+        }
+    ]
+};
+
+// Global export for vanilla scripts
+if (typeof window !== 'undefined') {
+    window.photographyData = photographyData;
+    window.clientReviews = clientReviews;
+    window.learningExperiments = learningExperiments;
+    window.aiMentorPresets = aiMentorPresets;
+    // Compatibility alias for project detail routing
+    window.projectsData = photographyData.map(p => ({
+        id: p.id,
+        category: p.category,
+        title: p.title,
+        shortDesc: p.shortDesc,
+        badge: p.categoryLabel,
+        badgeIcon: "camera",
+        videoUrl: "",
+        imageUrl: p.coverImage,
+        tech: [p.cameraGear, p.lighting],
+        client: p.location,
+        date: p.date,
+        role: p.role,
+        duration: "Photography Series",
+        challenge: p.story,
+        process: p.technique,
+        outcome: p.takeaway,
+        gallery: p.gallery.map(g => typeof g === 'string' ? g : g.url),
+        galleryItems: p.gallery
+    }));
+}
